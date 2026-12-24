@@ -1,0 +1,18 @@
+Clock                     5 ns (200 MHz), typical corner
+Worst setup slack         -1.435 ns
+Worst hold slack          0.250 ns
+Total negative slack      -75.635 ns
+Clock skew                0.05 ns between the worst pair (uncertainty not included)
+Cell area after synthesis 70779.132800 um2
+Design area               98820 um^2 56% utilization.
+Placed instances          27860 (with taps and fillers)
+Power                     29.5 mW (default activity)
+Worst IR drop on VDD      3.14e-04 V
+Routed wire length        234803 um
+Router violations         0
+Antenna violations        0
+Slew and cap violations   0
+KLayout DRC violations    0
+LVS                       match
+RTL simulation            PASS: 2000 matrices, 32000 values checked, 0 errors
+Routed netlist simulation PASS: 300 matrices, 4800 values checked, 0 errors

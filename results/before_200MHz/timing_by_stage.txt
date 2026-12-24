@@ -1,0 +1,6 @@
+SNAP synth_zero_wire wns_setup=-1.537 wns_hold=0.264 tns=-76.397
+SNAP placed wns_setup=-1.956 wns_hold=0.268 tns=-126.764
+SNAP cts_before_repair wns_setup=-1.982 wns_hold=0.252 tns=-130.444
+SNAP cts wns_setup=-1.396 wns_hold=0.252 tns=-75.204
+SNAP global_route wns_setup=-1.490 wns_hold=0.250 tns=-82.013
+SNAP signoff wns_setup=-1.435 wns_hold=0.250 tns=-75.635
