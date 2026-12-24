@@ -1,0 +1,2 @@
+PASS: 300 matrices, 4800 values checked, 0 errors
+tb/tb_systolic.v:73: $finish called at 54980000 (1ps)
