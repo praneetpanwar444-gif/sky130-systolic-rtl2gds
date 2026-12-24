@@ -1,0 +1,15 @@
+# Step 1: RTL to gates (Yosys)
+read_liberty -lib -ignore_miss_func -ignore_miss_dir @LIB@
+read_verilog rtl/pe.v rtl/systolic_top.v
+hierarchy -check -top systolic_top
+synth -top systolic_top -flatten @SYNTH_OPTS@
+dfflibmap -liberty @LIB@
+# ABC_ARGS is empty for the default (area-minded) script, or picks flow/abc_speed.script
+abc @ABC_ARGS@ -liberty @LIB@ -D @PERIOD_PS@ -constr build/abc.constr
+setundef -zero
+hilomap -singleton -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+splitnets -format __v_ @SPLIT@
+opt_clean -purge
+check -assert -mapped
+tee -o build/synth_stat.txt stat -liberty @LIB@
+write_verilog -noattr -noexpr -nohex -nodec build/netlist.v
